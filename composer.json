@@ -1,0 +1,33 @@
+{
+  "name": "tuseme/sdk",
+  "description": "Official PHP SDK for the Tuseme SMS API",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": ["sms", "tuseme", "api", "messaging", "kenya", "africa"],
+  "homepage": "https://docs.tuseme.co.ke/sdks",
+  "authors": [
+    {
+      "name": "Tuseme",
+      "email": "dev@tuseme.co.ke"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "ext-json": "*",
+    "ext-curl": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Tuseme\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tuseme\\Tests\\": "tests/"
+    }
+  }
+}
